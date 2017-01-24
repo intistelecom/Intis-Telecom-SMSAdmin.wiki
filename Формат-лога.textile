@@ -1,0 +1,22 @@
+h1. Формат лога
+
+Лог файл представлен ввиде файла с разделителями (csv, разделитель |). Каждая новая запись лога отделена от другой переносом строки (\n)
+
+h2. Описание формата и назначения колонок
+
+|Назначение|Формат|Допустимые значения|
+|Время|строка, ISO8601|Цифры, -, :, Т, +|
+|Уровень лога|строка|debug, error, info, warn|
+|Модуль программы|строка|Текст, имя модуля программы|
+|Текст|строка|Любые текстовые символы, кроме переноса строки|
+
+
+h2. Пример
+
+<pre>
+2017-01-10T12:11:50+0300 | debug | json::get_service_timestamp | Use timestamp url https://go.intistele.com/external/get/timestamp.php |
+2017-01-10T12:11:50+0300 | debug | json::get_service_timestamp | Send request for service timestamp |
+2017-01-10T12:11:50+0300 | debug | json::get_service_timestamp | Got service answer: 1484028711 |
+2017-01-10T12:11:50+0300 | debug | json::balance | https://go.intistele.com/external/get/balance.php?login=larissa44&return=json&signature=0078d79d6336bd66719450a6ccfd237f&timestamp=1484028711 |
+2017-01-10T12:11:51+0300 | debug | json::balance | {"money" : "7969.1078", "bonusAmount" : "0", "currency" : "EUR"} |
+</pre>
