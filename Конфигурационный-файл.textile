@@ -1,0 +1,33 @@
+# Конфигурационный файл может определять все не заданные в командной строке параметры, кроме -c
+# Параметры в конфигурационном файле записываются по длинному наименованию параметра командной строки без ведущих дефисов
+# Причем параметры какой-либо секции (шаблона) перезаписывают параметры определенные без секции. Данное правило реализуется конкретным действием в зависимости от запрограммированных сценариев и может отличаться в версиях.
+# Параметр action может быть задан в конфигурационном файле только глобально
+# Параметр params предназначен для сбора всех неименованных параметров командной строки. Каждое действие программы обрабатывает эти параметры по запрограммированному смыслу. Например, для отправки смс, набор данных в params будет обрабатываться как номера телефонов.
+
+h2. Примеры конфигурации
+
+*test.cfn*
+<pre>
+token      = 587d68b3aa1d80064a5b923f348b33fe688d8437
+action     = balance
+originator = Info
+tpl        = sms1
+
+smsurl     = https://go.intistele.com/external/get/send.php
+stateurl   = https://go.intistele.com/external/get/status.php
+balanceurl = https://go.intistele.com/external/get/balance.php
+stampurl   = https://go.intistele.com/external/get/timestamp.php
+
+[sms1]
+originator = Test2
+text   = Отправим парочку тестовых сообщений
+params = 79046630770
+params = 79046640077
+</pre>
+
+Результат: Запрошен баланс аккаунта
+<pre>
+a2m@ny2i:~/Documents/P/tango+/smsadmin/build> ./smsadmin -c ../tests/test.cfn
+Balance for account is: 8580 RUR
+a2m@ny2i:~/Documents/P/tango+/smsadmin/build> 
+</pre>
