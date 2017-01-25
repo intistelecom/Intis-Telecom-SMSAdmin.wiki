@@ -8,5 +8,5 @@ h2. Параметры сборки
 |SMSADMIN_VER_NAME|Имя версии программы|Определяется разработчиком|Нет|Нет|Cold Start|
 |SMSADMIN_DEFAULT_CONF_FILE|Имя файла конфига по-умолчанию|/etc/smsadmin.cfn|Да|Да, Параметр командной строки -с|/etc/smsadmin.cfn|
 |SMSADMIN_DEFAULT_LOG_FILE|Имя файла лога по-умолчанию|/var/log/smsadmin.log|Да|Да, Параметр командной сроки -l, Параметр файла конфигурации log|/var/log/smsadmin.log|
-|SMSADMIN_MAKE_SHARED|Статически линковать библиотеки boost, sms16xapi, системные: libstdc++, libgcc|OFF|Да|Нет|cmake -DSMSADMIN_MAKE_SHARED=ON|
+|SMSADMIN_MAKE_SHARED|Статически линковать библиотеки boost, sms16xapi, системные: libstdc++, libgcc|ON|Да|Нет|cmake -DSMSADMIN_MAKE_SHARED=OFF|
 |SMSADMIN_SECURITY_PURIFY_DISABLE|Отключить скрытие аторизационных данных в логе|OFF|Да|Нет|cmake -DSMSADMIN_SECURITY_PURIFY_DISABLE=ON|
