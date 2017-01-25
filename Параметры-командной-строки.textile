@@ -33,7 +33,7 @@ h3. Глобальные именованные параметры
 
 h3. Параметры сценария *balance*
 
-*@./smsadmin balance -t <token> [--balance-url=<url>]@*
+*@./smsadmin balance -t <token> [--balanceurl=<url>]@*
 
 |Наименование параметра|Тип|Обязательный|Описание|Версия|Пример|
 | --balanceurl=|string|нет|Адрес для отправки запросов. Если не указан используется прописаный в константах библиотеки|1.0.0|https://go.intistele.com/external/get/balance.php|
