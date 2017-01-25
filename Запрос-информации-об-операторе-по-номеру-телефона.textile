@@ -1,0 +1,16 @@
+_Пользователь вводит команду *operator* и опции командной строки. Сценарий формирует и отправляет запрос на сервер. Распарсивает ответ сервера и записывает полученный ответ в лог. Так же сценарий выводит данные в консоль_
+
+<pre>
+a2m@ny2i:~/Documents/P/tango+/smsadmin-1/build/OpenSuSE> ./smsadmin operator -c ../../tests/test.cfn -s 79046***770
+Operator information
+Phone: 79046***770
+Country: RUSSIAN FEDERATION
+Operator: TELE2 NCC (Rostelecom)
+Ported: false
+Currency: EUR
+Price: 0.015
+MCC: 250
+MNC: 03
+Region code: 56
+Timezone: 0
+</pre>
