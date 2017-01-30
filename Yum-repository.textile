@@ -1,0 +1,22 @@
+Examples of configuration file for Yum repository
+Create text file in /etc/yum.repos.d/intistelecom-smsadmin.repo with next content
+
+h3. For CentOS6
+
+<pre>
+[smsadmin-6-repo]
+name=SmsAdmin Yum repository
+baseurl=http://repo.intistele.com/centos/6/$basearch
+enabled=1
+gpgcheck=0
+</pre>
+
+h3. For CentOS7
+
+<pre>
+[smsadmin-7-repo]
+name=SmsAdmin Yum repository
+baseurl=http://repo.intistele.com/centos/7/$basearch
+enabled=1
+gpgcheck=0
+</pre>
