@@ -11,7 +11,7 @@ enabled=1
 gpgcheck=0
 </pre>
 
-h3. For CentOS7
+h3. For CentOS7 (RedHat7)
 
 <pre>
 [smsadmin-7-repo]
